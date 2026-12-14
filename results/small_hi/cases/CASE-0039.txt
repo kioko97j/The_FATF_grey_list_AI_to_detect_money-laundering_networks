@@ -1,0 +1,27 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0039 covers 6 linked transactions between 2026-02-19 01:38 and 2026-02-20 14:52, involving 3 customer accounts. The detection model gave a highest risk score of 0.987.
+
+2) Parties and accounts
+- BANK_A:AC103278 (bank acct, open 1267 days): sent KES 9,300.00, received KES 23,303.00
+- MNO_1:W101034 (wallet, open 47 days): sent KES 3,750.00, received KES 4,200.00
+- MNO_1:W101970 (wallet, open 91 days): sent KES 0.00, received KES 5,100.00
+- Further accounts are listed in the attached evidence pack.
+
+3) Transaction pattern
+- 2026-02-19 01:38: BANK_A:BR100001 to BANK_A:AC103278, KES 10,803.00, cash deposit (TX00222990)
+- 2026-02-19 12:18: BANK_A:BR100003 to BANK_A:AC103278, KES 12,500.00, cash deposit (TX00224541)
+- 2026-02-20 12:38: BANK_A:AC103278 to MNO_1:W101034, KES 4,200.00, bank to wallet (TX00229448)
+- 2026-02-20 12:42: BANK_A:AC103278 to MNO_1:W101970, KES 5,100.00, bank to wallet (TX00229469)
+- 2026-02-20 14:04: MNO_1:W101034 to MNO_1:AG100069, KES 1,300.00, cash out (TX00230090)
+- 2026-02-20 14:52: MNO_1:W101034 to MNO_1:AG100028, KES 2,450.00, cash out (TX00230466)
+
+4) Red flags observed
+- No catalogue pattern matched; the alert rests on the model score and needs closer manual review.
+- Funds crossed institutions: BANK_A, MNO_1.
+- 2 agent cash-out(s) totalling KES 3,750.00.
+- All activity fell within 37.2 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

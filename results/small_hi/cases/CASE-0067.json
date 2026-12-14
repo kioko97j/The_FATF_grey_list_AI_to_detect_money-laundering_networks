@@ -1,0 +1,56 @@
+{
+ "case_id": "CASE-0067",
+ "risk_score": 0.97,
+ "matched_pattern": "unclassified",
+ "pattern_description": "no catalogue pattern matched",
+ "accounts": [
+  {
+   "id": "MNO_1:W104048",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 2410,
+   "sent_kes": 1100.0,
+   "received_kes": 0.0
+  },
+  {
+   "id": "MNO_2:AG100058",
+   "type": "agent",
+   "institution": "MNO_2",
+   "age_days": 2530,
+   "sent_kes": 0.0,
+   "received_kes": 1100.0
+  }
+ ],
+ "transactions": [
+  {
+   "tx_id": "TX00259119",
+   "time": "2026-02-26 14:48",
+   "from": "MNO_1:W104048",
+   "to": "MNO_2:AG100058",
+   "amount_kes": 1100.0,
+   "type": "CASH_OUT",
+   "basis": "alert"
+  }
+ ],
+ "summary": {
+  "n_transactions": 1,
+  "n_alerts": 1,
+  "n_customer_accounts": 1,
+  "n_wallets": 1,
+  "n_new_wallets_under_30_days": 0,
+  "largest_transaction_kes": 1100.0,
+  "by_type": {
+   "CASH_OUT": {
+    "count": 1,
+    "total_kes": 1100.0
+   }
+  },
+  "first": "2026-02-26 14:48",
+  "last": "2026-02-26 14:48",
+  "time_span_hours": 0.0,
+  "institutions": [
+   "MNO_1",
+   "MNO_2"
+  ]
+ }
+}

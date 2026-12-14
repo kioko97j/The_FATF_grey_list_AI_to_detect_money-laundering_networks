@@ -1,0 +1,234 @@
+{
+  "- reverse": [
+    {
+      "pr_auc": 0.7463315946610962,
+      "f1": 0.6931216931216931,
+      "precision": 0.7178082191780822,
+      "recall": 0.670076726342711,
+      "alerts": 365,
+      "precision_at_budget": 0.8678414096916299,
+      "recall_at_budget": 0.5038363171355499,
+      "fpr": 0.00187648023319366,
+      "recall_at_fpr_0.1pct": 0.5959079283887468,
+      "network_recall": 0.8846153846153846,
+      "median_detection_delay_h": 0.9655555555555555,
+      "recall_by_pattern": {
+        "bank_wallet_pingpong": 0.6875,
+        "cashout_smurfing": 0.7913043478260869,
+        "cycle": 0.7,
+        "fan_out": 0.47674418604651164,
+        "paybill_layering": 0.673469387755102,
+        "rapid_passthrough": 0.7272727272727273,
+        "scatter_gather": 0.5833333333333334
+      },
+      "account_pr_auc": 0.7272017130691653,
+      "threshold": 3.1999943256378174,
+      "val_pr_auc": 0.7190274101965515,
+      "seconds": 831.1176602840424,
+      "params": 51890
+    }
+  ],
+  "- ego": [
+    {
+      "pr_auc": 0.7371297514522278,
+      "f1": 0.7398373983739838,
+      "precision": 0.7867435158501441,
+      "recall": 0.6982097186700768,
+      "alerts": 347,
+      "precision_at_budget": 0.8325991189427313,
+      "recall_at_budget": 0.4833759590792839,
+      "fpr": 0.001348150847148843,
+      "recall_at_fpr_0.1pct": 0.618925831202046,
+      "network_recall": 0.9230769230769231,
+      "median_detection_delay_h": 1.0797222222222222,
+      "recall_by_pattern": {
+        "bank_wallet_pingpong": 0.625,
+        "cashout_smurfing": 0.6956521739130435,
+        "cycle": 0.65,
+        "fan_out": 0.7558139534883721,
+        "paybill_layering": 0.6836734693877551,
+        "rapid_passthrough": 0.6363636363636364,
+        "scatter_gather": 0.8333333333333334
+      },
+      "account_pr_auc": 0.7421405688344893,
+      "threshold": 2.8770389556884766,
+      "val_pr_auc": 0.8294307914997273,
+      "seconds": 759.9189872741699,
+      "params": 70514
+    }
+  ],
+  "- port": [
+    {
+      "pr_auc": 0.7824145713103124,
+      "f1": 0.7374149659863946,
+      "precision": 0.7877906976744186,
+      "recall": 0.6930946291560103,
+      "alerts": 344,
+      "precision_at_budget": 0.8414096916299559,
+      "recall_at_budget": 0.4884910485933504,
+      "fpr": 0.0013299325924576427,
+      "recall_at_fpr_0.1pct": 0.618925831202046,
+      "network_recall": 0.9230769230769231,
+      "median_detection_delay_h": 1.5981944444444445,
+      "recall_by_pattern": {
+        "bank_wallet_pingpong": 0.6875,
+        "cashout_smurfing": 0.6521739130434783,
+        "cycle": 0.7,
+        "fan_out": 0.7674418604651163,
+        "paybill_layering": 0.7551020408163265,
+        "rapid_passthrough": 0.4772727272727273,
+        "scatter_gather": 0.8333333333333334
+      },
+      "account_pr_auc": 0.7811564075379903,
+      "threshold": 3.948467969894409,
+      "val_pr_auc": 0.8541393016676055,
+      "seconds": 855.5937449932098,
+      "params": 70466
+    }
+  ],
+  "- edge_update": [
+    {
+      "pr_auc": 0.7979325720006977,
+      "f1": 0.776196636481242,
+      "precision": 0.7853403141361257,
+      "recall": 0.7672634271099744,
+      "alerts": 382,
+      "precision_at_budget": 0.8942731277533039,
+      "recall_at_budget": 0.5191815856777494,
+      "fpr": 0.0014938968846784479,
+      "recall_at_fpr_0.1pct": 0.7263427109974424,
+      "network_recall": 0.8846153846153846,
+      "median_detection_delay_h": 0.2708333333333333,
+      "recall_by_pattern": {
+        "bank_wallet_pingpong": 0.75,
+        "cashout_smurfing": 0.808695652173913,
+        "cycle": 0.8,
+        "fan_out": 0.8255813953488372,
+        "paybill_layering": 0.7142857142857143,
+        "rapid_passthrough": 0.6136363636363636,
+        "scatter_gather": 0.9166666666666666
+      },
+      "account_pr_auc": 0.8217831002898491,
+      "threshold": 2.4570236206054688,
+      "val_pr_auc": 0.8991138159695349,
+      "seconds": 536.0771493911743,
+      "params": 51794
+    }
+  ],
+  "- node_types": [
+    {
+      "pr_auc": 0.7882850219850125,
+      "f1": 0.743849493487699,
+      "precision": 0.8566666666666667,
+      "recall": 0.6572890025575447,
+      "alerts": 300,
+      "precision_at_budget": 0.8766519823788547,
+      "recall_at_budget": 0.5089514066496164,
+      "fpr": 0.000783384951721625,
+      "recall_at_fpr_0.1pct": 0.6956521739130435,
+      "network_recall": 0.8846153846153846,
+      "median_detection_delay_h": 1.193888888888889,
+      "recall_by_pattern": {
+        "bank_wallet_pingpong": 0.625,
+        "cashout_smurfing": 0.6782608695652174,
+        "cycle": 0.8,
+        "fan_out": 0.5581395348837209,
+        "paybill_layering": 0.673469387755102,
+        "rapid_passthrough": 0.6136363636363636,
+        "scatter_gather": 1.0
+      },
+      "account_pr_auc": 0.7922061025363649,
+      "threshold": 3.1001012325286865,
+      "val_pr_auc": 0.8674807470449958,
+      "seconds": 811.3764524459839,
+      "params": 70274
+    }
+  ],
+  "- cross_inst": [
+    {
+      "pr_auc": 0.8215845236364883,
+      "f1": 0.7926509186351706,
+      "precision": 0.8140161725067385,
+      "recall": 0.7723785166240409,
+      "alerts": 371,
+      "precision_at_budget": 0.9074889867841409,
+      "recall_at_budget": 0.5268542199488491,
+      "fpr": 0.0012570595736928402,
+      "recall_at_fpr_0.1pct": 0.7391304347826086,
+      "network_recall": 0.9615384615384616,
+      "median_detection_delay_h": 0.2708333333333333,
+      "recall_by_pattern": {
+        "bank_wallet_pingpong": 0.6875,
+        "cashout_smurfing": 0.8173913043478261,
+        "cycle": 0.8,
+        "fan_out": 0.7558139534883721,
+        "paybill_layering": 0.7448979591836735,
+        "rapid_passthrough": 0.7045454545454546,
+        "scatter_gather": 1.0
+      },
+      "account_pr_auc": 0.8136544607475631,
+      "threshold": 2.7872979640960693,
+      "val_pr_auc": 0.8851458403039114,
+      "seconds": 953.1000034809113,
+      "params": 70466
+    }
+  ],
+  "- temporal": [
+    {
+      "pr_auc": 0.7649519268423162,
+      "f1": 0.7412398921832883,
+      "precision": 0.7834757834757835,
+      "recall": 0.7033248081841432,
+      "alerts": 351,
+      "precision_at_budget": 0.8766519823788547,
+      "recall_at_budget": 0.5089514066496164,
+      "fpr": 0.0013845873565312443,
+      "recall_at_fpr_0.1pct": 0.6265984654731458,
+      "network_recall": 0.9615384615384616,
+      "median_detection_delay_h": 0.0,
+      "recall_by_pattern": {
+        "bank_wallet_pingpong": 0.5625,
+        "cashout_smurfing": 0.6260869565217392,
+        "cycle": 0.75,
+        "fan_out": 0.7441860465116279,
+        "paybill_layering": 0.7551020408163265,
+        "rapid_passthrough": 0.6818181818181818,
+        "scatter_gather": 0.9166666666666666
+      },
+      "account_pr_auc": 0.8009136655665632,
+      "threshold": 3.1000895500183105,
+      "val_pr_auc": 0.8175795692092679,
+      "seconds": 703.785222530365,
+      "params": 70226
+    }
+  ],
+  "- multitask": [
+    {
+      "pr_auc": 0.8324305126947539,
+      "f1": 0.809278350515464,
+      "precision": 0.8155844155844156,
+      "recall": 0.80306905370844,
+      "alerts": 385,
+      "precision_at_budget": 0.920704845814978,
+      "recall_at_budget": 0.5345268542199488,
+      "fpr": 0.0012934960830752414,
+      "recall_at_fpr_0.1pct": 0.7672634271099744,
+      "network_recall": 1.0,
+      "median_detection_delay_h": 0.23152777777777778,
+      "recall_by_pattern": {
+        "bank_wallet_pingpong": 0.75,
+        "cashout_smurfing": 0.8434782608695652,
+        "cycle": 0.75,
+        "fan_out": 0.8488372093023255,
+        "paybill_layering": 0.7653061224489796,
+        "rapid_passthrough": 0.7045454545454546,
+        "scatter_gather": 0.9166666666666666
+      },
+      "account_pr_auc": 0.8316236046784642,
+      "threshold": 2.8572094440460205,
+      "val_pr_auc": 0.9030903364420185,
+      "seconds": 839.4331753253937,
+      "params": 68209
+    }
+  ]
+}

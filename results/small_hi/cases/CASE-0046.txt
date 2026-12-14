@@ -1,0 +1,19 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0046 covers 1 linked transactions between 2026-03-01 16:29 and 2026-03-01 16:29, involving 2 customer accounts. The detection model gave a highest risk score of 0.982.
+
+2) Parties and accounts
+- MNO_1:W103986 (wallet, open 50 days): sent KES 5,100.00, received KES 0.00
+- BANK_C:AC103987 (bank acct, open 50 days): sent KES 0.00, received KES 5,100.00
+
+3) Transaction pattern
+- 2026-03-01 16:29: MNO_1:W103986 to BANK_C:AC103987, KES 5,100.00, wallet to bank (TX00275051)
+
+4) Red flags observed
+- No catalogue pattern matched; the alert rests on the model score and needs closer manual review.
+- Funds crossed institutions: BANK_C, MNO_1.
+- All activity fell within 0.0 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

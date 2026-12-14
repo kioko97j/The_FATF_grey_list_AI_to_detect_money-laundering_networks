@@ -1,0 +1,39 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0015 covers 9 linked transactions between 2026-02-12 13:53 and 2026-02-24 20:08, involving 13 customer accounts. The largest single transaction was KES 45,500.00. The detection model gave a highest risk score of 0.996. The activity is consistent with repeated bank-wallet-bank movement.
+
+2) Parties and accounts
+- BANK_B:AC103262 (bank acct, open 2462 days): sent KES 44,500.00, received KES 45,500.00
+- MNO_1:W103173 (wallet, open 180 days): sent KES 41,000.00, received KES 44,500.00
+- MNO_1:W103261 (wallet, open 2188 days): sent KES 45,500.00, received KES 0.00
+- BANK_A:AC103174 (bank acct, open 224 days): sent KES 0.00, received KES 41,000.00
+- BANK_A:AC100166 (bank acct, open 2616 days): sent KES 10,000.00, received KES 0.00
+- MNO_1:W103098 (wallet, open 2998 days): sent KES 0.00, received KES 10,000.00
+- MNO_1:W105589 (wallet, open 2975 days): sent KES 0.00, received KES 6,450.00
+- MNO_1:W101024 (wallet, open 18 days): sent KES 2,600.00, received KES 0.00
+- MNO_1:W101500 (wallet, open 69 days): sent KES 2,250.00, received KES 0.00
+- MNO_1:W101698 (wallet, open 1941 days): sent KES 1,600.00, received KES 0.00
+- MNO_1:W101956 (wallet, open 46 days): sent KES 1,250.00, received KES 0.00
+- MNO_1:W103997 (wallet, open 2924 days): sent KES 0.00, received KES 1,250.00
+- Further accounts are listed in the attached evidence pack.
+
+3) Transaction pattern
+- 2026-02-12 13:53: MNO_1:W101956 to MNO_1:W103997, KES 1,250.00, p2p (TX00191775)
+- 2026-02-19 17:32: BANK_A:AC100166 to MNO_1:W103098, KES 10,000.00, bank to wallet (TX00226771)
+- 2026-02-21 10:10: MNO_1:W101500 to MNO_1:W105589, KES 2,250.00, p2p (TX00233318)
+- 2026-02-21 12:09: MNO_1:W101698 to MNO_1:W105589, KES 1,600.00, p2p (TX00233977)
+- 2026-02-21 18:13: MNO_1:W101024 to MNO_1:W105589, KES 2,600.00, p2p (TX00236548)
+- 2026-02-24 18:43: MNO_1:W103261 to BANK_B:AC103262, KES 45,500.00, wallet to bank (TX00251059)
+- 2026-02-24 19:58: BANK_B:AC103262 to MNO_1:W103173, KES 44,500.00, bank to wallet (TX00251309)
+- 2026-02-24 20:08: MNO_1:W103173 to BANK_A:AC103174, KES 41,000.00, wallet to bank (TX00251327)
+- The remaining transactions are listed in the attached evidence pack.
+
+4) Red flags observed
+- Pattern matched in the typology catalogue: repeated bank-wallet-bank movement.
+- 1 of 10 wallets were opened less than a month before the last transaction.
+- Funds crossed institutions: BANK_A, BANK_B, MNO_1, MNO_2.
+- All activity fell within 294.2 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

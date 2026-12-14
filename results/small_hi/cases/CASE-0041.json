@@ -1,0 +1,56 @@
+{
+ "case_id": "CASE-0041",
+ "risk_score": 0.986,
+ "matched_pattern": "unclassified",
+ "pattern_description": "no catalogue pattern matched",
+ "accounts": [
+  {
+   "id": "MNO_1:W106116",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 2960,
+   "sent_kes": 36500.0,
+   "received_kes": 0.0
+  },
+  {
+   "id": "BANK_D:AC106117",
+   "type": "bank_acct",
+   "institution": "BANK_D",
+   "age_days": 3055,
+   "sent_kes": 0.0,
+   "received_kes": 36500.0
+  }
+ ],
+ "transactions": [
+  {
+   "tx_id": "TX00251801",
+   "time": "2026-02-25 05:13",
+   "from": "MNO_1:W106116",
+   "to": "BANK_D:AC106117",
+   "amount_kes": 36500.0,
+   "type": "WALLET_TO_BANK",
+   "basis": "alert"
+  }
+ ],
+ "summary": {
+  "n_transactions": 1,
+  "n_alerts": 1,
+  "n_customer_accounts": 2,
+  "n_wallets": 1,
+  "n_new_wallets_under_30_days": 0,
+  "largest_transaction_kes": 36500.0,
+  "by_type": {
+   "WALLET_TO_BANK": {
+    "count": 1,
+    "total_kes": 36500.0
+   }
+  },
+  "first": "2026-02-25 05:13",
+  "last": "2026-02-25 05:13",
+  "time_span_hours": 0.0,
+  "institutions": [
+   "BANK_D",
+   "MNO_1"
+  ]
+ }
+}

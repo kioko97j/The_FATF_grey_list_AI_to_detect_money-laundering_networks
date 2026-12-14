@@ -1,0 +1,55 @@
+{
+ "case_id": "CASE-0064",
+ "risk_score": 0.971,
+ "matched_pattern": "unclassified",
+ "pattern_description": "no catalogue pattern matched",
+ "accounts": [
+  {
+   "id": "BANK_B:BR100004",
+   "type": "branch",
+   "institution": "BANK_B",
+   "age_days": 3059,
+   "sent_kes": 10500.0,
+   "received_kes": 0.0
+  },
+  {
+   "id": "BANK_B:AC104665",
+   "type": "bank_acct",
+   "institution": "BANK_B",
+   "age_days": 3059,
+   "sent_kes": 0.0,
+   "received_kes": 10500.0
+  }
+ ],
+ "transactions": [
+  {
+   "tx_id": "TX00276183",
+   "time": "2026-03-01 20:56",
+   "from": "BANK_B:BR100004",
+   "to": "BANK_B:AC104665",
+   "amount_kes": 10500.0,
+   "type": "CASH_DEPOSIT",
+   "basis": "alert"
+  }
+ ],
+ "summary": {
+  "n_transactions": 1,
+  "n_alerts": 1,
+  "n_customer_accounts": 1,
+  "n_wallets": 0,
+  "n_new_wallets_under_30_days": 0,
+  "largest_transaction_kes": 10500.0,
+  "by_type": {
+   "CASH_DEPOSIT": {
+    "count": 1,
+    "total_kes": 10500.0
+   }
+  },
+  "first": "2026-03-01 20:56",
+  "last": "2026-03-01 20:56",
+  "time_span_hours": 0.0,
+  "institutions": [
+   "BANK_B"
+  ]
+ }
+}

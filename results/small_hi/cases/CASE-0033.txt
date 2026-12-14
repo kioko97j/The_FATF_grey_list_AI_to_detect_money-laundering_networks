@@ -1,0 +1,26 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0033 covers 4 linked transactions between 2026-02-09 11:05 and 2026-02-19 08:51, involving 5 customer accounts. The detection model gave a highest risk score of 0.99.
+
+2) Parties and accounts
+- MNO_2:W102043 (wallet, open 21 days): sent KES 25,322.00, received KES 3,500.00
+- BANK_B:AC100104 (bank acct, open 2990 days): sent KES 0.00, received KES 25,322.00
+- BANK_B:AC101985 (bank acct, open 2753 days): sent KES 21,750.00, received KES 0.00
+- MNO_1:W100786 (wallet, open 280 days): sent KES 0.00, received KES 10,000.00
+- MNO_1:W102998 (wallet, open 89 days): sent KES 0.00, received KES 8,250.00
+
+3) Transaction pattern
+- 2026-02-09 11:05: BANK_B:AC101985 to MNO_2:W102043, KES 3,500.00, bank to wallet (TX00176415)
+- 2026-02-09 11:22: BANK_B:AC101985 to MNO_1:W100786, KES 10,000.00, bank to wallet (TX00176512)
+- 2026-02-09 13:11: BANK_B:AC101985 to MNO_1:W102998, KES 8,250.00, bank to wallet (TX00177217)
+- 2026-02-19 08:51: MNO_2:W102043 to BANK_B:AC100104, KES 25,322.00, wallet to bank (TX00223469)
+
+4) Red flags observed
+- No catalogue pattern matched; the alert rests on the model score and needs closer manual review.
+- 1 of 3 wallets were opened less than a month before the last transaction.
+- Funds crossed institutions: BANK_B, MNO_1, MNO_2.
+- All activity fell within 237.8 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

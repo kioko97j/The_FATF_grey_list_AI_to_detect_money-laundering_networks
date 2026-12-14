@@ -1,0 +1,40 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0005 covers 32 linked transactions between 2026-02-23 20:13 and 2026-02-27 08:43, involving 19 customer accounts. The largest single transaction was KES 121,774.68. The detection model gave a highest risk score of 0.998. The activity is consistent with layering through a paybill or till.
+
+2) Parties and accounts
+- MNO_1:PB100185 (paybill, open 68 days): sent KES 121,774.68, received KES 120,655.00
+- BANK_A:AC100184 (bank acct, open 68 days): sent KES 0.00, received KES 121,774.68
+- BANK_B:AC106532 (bank acct, open 1385 days): sent KES 97,850.00, received KES 0.00
+- MNO_1:W100713 (wallet, open 2881 days): sent KES 24,572.00, received KES 13,000.00
+- MNO_1:W100645 (wallet, open 2654 days): sent KES 17,000.00, received KES 18,000.00
+- MNO_1:W106670 (wallet, open 42 days): sent KES 12,527.00, received KES 9,250.00
+- MNO_1:W105011 (wallet, open 71 days): sent KES 9,100.00, received KES 9,800.00
+- MNO_1:W105492 (wallet, open 2115 days): sent KES 8,750.00, received KES 9,200.00
+- MNO_1:W104284 (wallet, open 71 days): sent KES 8,500.00, received KES 8,750.00
+- MNO_1:W102872 (wallet, open 49 days): sent KES 7,350.00, received KES 7,550.00
+- MNO_1:W106397 (wallet, open 98 days): sent KES 8,661.00, received KES 5,100.00
+- BANK_A:AC100546 (bank acct, open 731 days): sent KES 0.00, received KES 12,572.00
+- Further accounts are listed in the attached evidence pack.
+
+3) Transaction pattern
+- 2026-02-23 20:15: BANK_B:AC106532 to MNO_1:W100645, KES 18,000.00, bank to wallet (TX00246493)
+- 2026-02-23 20:26: BANK_B:AC106532 to MNO_1:W100713, KES 13,000.00, bank to wallet (TX00246516)
+- 2026-02-23 20:26: MNO_1:W104008 to MNO_1:PB100185, KES 11,000.00, till (TX00246517)
+- 2026-02-23 20:28: MNO_1:W100645 to MNO_1:PB100185, KES 17,000.00, till (TX00246522)
+- 2026-02-23 20:38: BANK_B:AC106532 to MNO_1:W105011, KES 9,800.00, bank to wallet (TX00246542)
+- 2026-02-23 22:53: MNO_1:W100713 to MNO_1:PB100185, KES 12,000.00, till (TX00246731)
+- 2026-02-24 01:41: MNO_1:PB100185 to BANK_A:AC100184, KES 121,774.68, paybill to bank (TX00246812)
+- 2026-02-27 08:43: MNO_1:W100713 to BANK_A:AC100546, KES 10,072.00, wallet to bank (TX00261707)
+- The remaining transactions are listed in the attached evidence pack.
+
+4) Red flags observed
+- Pattern matched in the typology catalogue: layering through a paybill or till.
+- 1 of 16 wallets were opened less than a month before the last transaction.
+- Funds crossed institutions: BANK_A, BANK_B, MNO_1, MNO_2.
+- 2 agent cash-out(s) totalling KES 3,806.00.
+- All activity fell within 84.5 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

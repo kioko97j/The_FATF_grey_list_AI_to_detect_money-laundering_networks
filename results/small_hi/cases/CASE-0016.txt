@@ -1,0 +1,30 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0016 covers 6 linked transactions between 2026-02-09 22:31 and 2026-02-19 01:28, involving 5 customer accounts. The largest single transaction was KES 24,500.00. The detection model gave a highest risk score of 0.996. The activity is consistent with rapid pass-through along a chain of wallets.
+
+2) Parties and accounts
+- MNO_2:W103077 (wallet, open 23 days): sent KES 18,500.00, received KES 20,500.00
+- BANK_A:AC104409 (bank acct, open 2519 days): sent KES 9,750.00, received KES 24,500.00
+- MNO_1:W106049 (wallet, open 82 days): sent KES 13,320.00, received KES 18,500.00
+- MNO_1:W101788 (wallet, open 93 days): sent KES 20,500.00, received KES 9,750.00
+- MNO_1:W106345 (wallet, open 1390 days): sent KES 0.00, received KES 7,300.00
+- Further accounts are listed in the attached evidence pack.
+
+3) Transaction pattern
+- 2026-02-09 22:31: BANK_A:BR100001 to BANK_A:AC104409, KES 24,500.00, cash deposit (TX00179845)
+- 2026-02-10 13:53: BANK_A:AC104409 to MNO_1:W101788, KES 9,750.00, bank to wallet (TX00182075)
+- 2026-02-18 16:43: MNO_1:W101788 to MNO_2:W103077, KES 20,500.00, p2p (TX00221678)
+- 2026-02-18 17:53: MNO_2:W103077 to MNO_1:W106049, KES 18,500.00, p2p (TX00222078)
+- 2026-02-18 18:31: MNO_1:W106049 to MNO_1:W106345, KES 7,300.00, p2p (TX00222267)
+- 2026-02-19 01:28: MNO_1:W106049 to MNO_2:AG100039, KES 6,020.00, cash out (TX00222983)
+
+4) Red flags observed
+- Pattern matched in the typology catalogue: rapid pass-through along a chain of wallets.
+- 1 of 4 wallets were opened less than a month before the last transaction.
+- Funds crossed institutions: BANK_A, MNO_1, MNO_2.
+- 1 agent cash-out(s) totalling KES 6,020.00.
+- All activity fell within 218.9 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

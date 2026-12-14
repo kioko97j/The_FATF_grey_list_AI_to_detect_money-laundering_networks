@@ -1,0 +1,28 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0031 covers 6 linked transactions between 2026-02-16 18:59 and 2026-02-24 17:56, involving 4 customer accounts. The largest single transaction was KES 17,500.00. The detection model gave a highest risk score of 0.991. The activity is consistent with rapid pass-through along a chain of wallets.
+
+2) Parties and accounts
+- BANK_B:AC103082 (bank acct, open 664 days): sent KES 9,600.00, received KES 50,000.00
+- MNO_1:W103280 (wallet, open 2691 days): sent KES 2,500.00, received KES 12,200.00
+- MNO_1:W101154 (wallet, open 83 days): sent KES 2,600.00, received KES 0.00
+- MNO_1:W101287 (wallet, open 21 days): sent KES 0.00, received KES 2,500.00
+- Further accounts are listed in the attached evidence pack.
+
+3) Transaction pattern
+- 2026-02-16 18:59: BANK_B:AC103082 to MNO_1:W103280, KES 9,600.00, bank to wallet (TX00212506)
+- 2026-02-18 21:10: BANK_B:BR100004 to BANK_B:AC103082, KES 17,000.00, cash deposit (TX00222731)
+- 2026-02-19 13:17: BANK_B:BR100005 to BANK_B:AC103082, KES 15,500.00, cash deposit (TX00224995)
+- 2026-02-19 15:50: BANK_B:BR100006 to BANK_B:AC103082, KES 17,500.00, cash deposit (TX00226160)
+- 2026-02-24 17:36: MNO_1:W101154 to MNO_1:W103280, KES 2,600.00, p2p (TX00250730)
+- 2026-02-24 17:56: MNO_1:W103280 to MNO_1:W101287, KES 2,500.00, p2p (TX00250822)
+
+4) Red flags observed
+- Pattern matched in the typology catalogue: rapid pass-through along a chain of wallets.
+- 1 of 3 wallets were opened less than a month before the last transaction.
+- Funds crossed institutions: BANK_B, MNO_1.
+- All activity fell within 190.9 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

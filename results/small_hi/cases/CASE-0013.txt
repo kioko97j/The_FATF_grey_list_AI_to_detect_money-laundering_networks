@@ -1,0 +1,27 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0013 covers 5 linked transactions between 2026-02-18 20:47 and 2026-02-25 08:28, involving 4 customer accounts. The largest single transaction was KES 107,000.00. The detection model gave a highest risk score of 0.996. The activity is consistent with funds returning to their origin.
+
+2) Parties and accounts
+- MNO_2:W101300 (wallet, open 361 days): sent KES 118,260.00, received KES 101,131.00
+- MNO_1:W102557 (wallet, open 64 days): sent KES 101,131.00, received KES 107,000.00
+- MNO_1:W106020 (wallet, open 64 days): sent KES 107,000.00, received KES 22,500.00
+- MNO_2:W104846 (wallet, open 2721 days): sent KES 0.00, received KES 95,000.00
+- Further accounts are listed in the attached evidence pack.
+
+3) Transaction pattern
+- 2026-02-18 20:47: MNO_2:W101300 to MNO_1:W106020, KES 22,500.00, p2p (TX00222685)
+- 2026-02-24 23:16: MNO_1:W106020 to MNO_1:W102557, KES 107,000.00, p2p (TX00251627)
+- 2026-02-25 03:06: MNO_1:W102557 to MNO_2:W101300, KES 101,131.00, p2p (TX00251734)
+- 2026-02-25 07:29: MNO_2:W101300 to MNO_2:W104846, KES 95,000.00, p2p (TX00251975)
+- 2026-02-25 08:28: MNO_2:W101300 to MNO_1:AG100049, KES 760.00, cash out (TX00252109)
+
+4) Red flags observed
+- Pattern matched in the typology catalogue: funds returning to their origin.
+- Funds crossed institutions: MNO_1, MNO_2.
+- 1 agent cash-out(s) totalling KES 760.00.
+- All activity fell within 155.7 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

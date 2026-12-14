@@ -1,0 +1,15 @@
+data/raw/*
+!data/**/.gitkeep
+data/simulated/*
+data/processed/*
+__pycache__/
+*.pyc
+.pytest_cache/
+.numba_cache/
+results/_invalid/
+results/tiny/
+results/*.log
+results/**/*.npz
+results/**/decisions.csv
+results/**/*_reviewed.txt
+!data/*/.gitkeep

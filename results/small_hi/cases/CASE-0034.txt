@@ -1,0 +1,33 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0034 covers 7 linked transactions between 2026-02-18 10:58 and 2026-02-26 16:41, involving 8 customer accounts. The largest single transaction was KES 47,000.00. The detection model gave a highest risk score of 0.99. The activity is consistent with repeated bank-wallet-bank movement.
+
+2) Parties and accounts
+- MNO_1:W106724 (wallet, open 90 days): sent KES 47,000.00, received KES 46,000.00
+- BANK_A:AC106725 (bank acct, open 486 days): sent KES 0.00, received KES 47,000.00
+- BANK_C:AC101428 (bank acct, open 1841 days): sent KES 31,400.00, received KES 15,000.00
+- MNO_2:W102428 (wallet, open 53 days): sent KES 19,500.00, received KES 0.00
+- MNO_1:W106793 (wallet, open 405 days): sent KES 0.00, received KES 16,500.00
+- MNO_1:W102789 (wallet, open 2531 days): sent KES 5,122.00, received KES 0.00
+- BANK_B:AC100494 (bank acct, open 567 days): sent KES 0.00, received KES 5,122.00
+- MNO_1:W103604 (wallet, open 20 days): sent KES 0.00, received KES 4,900.00
+- Further accounts are listed in the attached evidence pack.
+
+3) Transaction pattern
+- 2026-02-18 10:58: BANK_C:AC101428 to MNO_1:W106724, KES 26,500.00, bank to wallet (TX00219116)
+- 2026-02-19 18:38: MNO_1:AG100054 to MNO_1:W106793, KES 16,500.00, cash in (TX00227098)
+- 2026-02-22 12:09: MNO_2:W102428 to MNO_1:W106724, KES 19,500.00, p2p (TX00238787)
+- 2026-02-23 11:16: BANK_C:BR100008 to BANK_C:AC101428, KES 15,000.00, cash deposit (TX00243295)
+- 2026-02-24 09:24: BANK_C:AC101428 to MNO_1:W103604, KES 4,900.00, bank to wallet (TX00247425)
+- 2026-02-25 16:36: MNO_1:W102789 to BANK_B:AC100494, KES 5,122.00, wallet to bank (TX00255189)
+- 2026-02-26 16:41: MNO_1:W106724 to BANK_A:AC106725, KES 47,000.00, wallet to bank (TX00259848)
+
+4) Red flags observed
+- Pattern matched in the typology catalogue: repeated bank-wallet-bank movement.
+- 1 of 5 wallets were opened less than a month before the last transaction.
+- Funds crossed institutions: BANK_A, BANK_B, BANK_C, MNO_1, MNO_2.
+- All activity fell within 197.7 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

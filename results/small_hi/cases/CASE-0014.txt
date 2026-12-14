@@ -1,0 +1,32 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0014 covers 7 linked transactions between 2026-02-09 11:07 and 2026-02-22 13:47, involving 9 customer accounts. The detection model gave a highest risk score of 0.996.
+
+2) Parties and accounts
+- MNO_1:W101514 (wallet, open 40 days): sent KES 235,000.00, received KES 249,150.00
+- BANK_D:AC101515 (bank acct, open 40 days): sent KES 216,000.00, received KES 235,000.00
+- BANK_B:AC101985 (bank acct, open 2756 days): sent KES 280,456.00, received KES 0.00
+- MNO_1:W102998 (wallet, open 92 days): sent KES 0.00, received KES 216,000.00
+- MNO_1:W101984 (wallet, open 2523 days): sent KES 0.00, received KES 31,306.00
+- MNO_1:W106349 (wallet, open 1980 days): sent KES 2,687.00, received KES 0.00
+- MNO_1:W106001 (wallet, open 2251 days): sent KES 0.00, received KES 2,687.00
+- BANK_C:AC101140 (bank acct, open 2603 days): sent KES 1,050.00, received KES 0.00
+- MNO_1:W101139 (wallet, open 2242 days): sent KES 0.00, received KES 1,050.00
+
+3) Transaction pattern
+- 2026-02-09 11:07: BANK_B:AC101985 to MNO_1:W101514, KES 9,150.00, bank to wallet (TX00176433)
+- 2026-02-12 18:21: BANK_B:AC101985 to MNO_1:W101984, KES 31,306.00, bank to wallet (TX00193541)
+- 2026-02-19 16:44: BANK_C:AC101140 to MNO_1:W101139, KES 1,050.00, bank to wallet (TX00226491)
+- 2026-02-20 10:28: MNO_1:W106349 to MNO_1:W106001, KES 2,687.00, p2p (TX00228675)
+- 2026-02-22 13:22: BANK_B:AC101985 to MNO_1:W101514, KES 240,000.00, bank to wallet (TX00239304)
+- 2026-02-22 13:41: MNO_1:W101514 to BANK_D:AC101515, KES 235,000.00, wallet to bank (TX00239443)
+- 2026-02-22 13:47: BANK_D:AC101515 to MNO_1:W102998, KES 216,000.00, bank to wallet (TX00239490)
+
+4) Red flags observed
+- No catalogue pattern matched; the alert rests on the model score and needs closer manual review.
+- Funds crossed institutions: BANK_B, BANK_C, BANK_D, MNO_1.
+- All activity fell within 314.7 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

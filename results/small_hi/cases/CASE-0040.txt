@@ -1,0 +1,27 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0040 covers 4 linked transactions between 2026-02-12 17:47 and 2026-02-24 12:04, involving 7 customer accounts. The detection model gave a highest risk score of 0.987.
+
+2) Parties and accounts
+- BANK_B:AC106222 (bank acct, open 604 days): sent KES 14,000.00, received KES 38,500.00
+- MNO_1:W106221 (wallet, open 410 days): sent KES 38,500.00, received KES 0.00
+- MNO_1:W106020 (wallet, open 63 days): sent KES 19,000.00, received KES 0.00
+- MNO_2:W101749 (wallet, open 2370 days): sent KES 0.00, received KES 19,000.00
+- MNO_1:W105438 (wallet, open 509 days): sent KES 0.00, received KES 14,000.00
+- BANK_A:AC101463 (bank acct, open 2886 days): sent KES 5,353.00, received KES 0.00
+- MNO_1:W101462 (wallet, open 2776 days): sent KES 0.00, received KES 5,353.00
+
+3) Transaction pattern
+- 2026-02-12 17:47: MNO_1:W106020 to MNO_2:W101749, KES 19,000.00, p2p (TX00193390)
+- 2026-02-23 06:41: BANK_A:AC101463 to MNO_1:W101462, KES 5,353.00, bank to wallet (TX00242312)
+- 2026-02-23 13:30: MNO_1:W106221 to BANK_B:AC106222, KES 38,500.00, wallet to bank (TX00244208)
+- 2026-02-24 12:04: BANK_B:AC106222 to MNO_1:W105438, KES 14,000.00, bank to wallet (TX00248288)
+
+4) Red flags observed
+- No catalogue pattern matched; the alert rests on the model score and needs closer manual review.
+- Funds crossed institutions: BANK_A, BANK_B, MNO_1, MNO_2.
+- All activity fell within 282.3 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

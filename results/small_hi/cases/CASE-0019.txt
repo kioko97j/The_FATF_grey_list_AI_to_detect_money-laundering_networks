@@ -1,0 +1,31 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0019 covers 7 linked transactions between 2026-02-11 16:38 and 2026-02-18 20:47, involving 6 customer accounts. The largest single transaction was KES 145,000.00. The detection model gave a highest risk score of 0.993. The activity is consistent with rapid pass-through along a chain of wallets.
+
+2) Parties and accounts
+- BANK_A:AC101810 (bank acct, open 2490 days): sent KES 16,000.00, received KES 145,000.00
+- MNO_1:W102557 (wallet, open 57 days): sent KES 42,500.00, received KES 25,000.00
+- MNO_1:W105345 (wallet, open 58 days): sent KES 25,000.00, received KES 42,500.00
+- MNO_2:W101300 (wallet, open 354 days): sent KES 22,500.00, received KES 23,500.00
+- BANK_D:AC100824 (bank acct, open 3048 days): sent KES 26,500.00, received KES 0.00
+- MNO_1:W106020 (wallet, open 57 days): sent KES 0.00, received KES 22,500.00
+- Further accounts are listed in the attached evidence pack.
+
+3) Transaction pattern
+- 2026-02-11 16:38: BANK_A:BR100001 to BANK_A:AC101810, KES 145,000.00, cash deposit (TX00188276)
+- 2026-02-12 14:59: BANK_A:AC101810 to MNO_1:W105345, KES 16,000.00, bank to wallet (TX00192270)
+- 2026-02-12 15:30: MNO_1:W102557 to MNO_1:AG100055, KES 19,000.00, cash out (TX00192494)
+- 2026-02-18 18:50: BANK_D:AC100824 to MNO_1:W105345, KES 26,500.00, bank to wallet (TX00222352)
+- 2026-02-18 19:06: MNO_1:W105345 to MNO_1:W102557, KES 25,000.00, p2p (TX00222412)
+- 2026-02-18 20:38: MNO_1:W102557 to MNO_2:W101300, KES 23,500.00, p2p (TX00222672)
+- 2026-02-18 20:47: MNO_2:W101300 to MNO_1:W106020, KES 22,500.00, p2p (TX00222685)
+
+4) Red flags observed
+- Pattern matched in the typology catalogue: rapid pass-through along a chain of wallets.
+- Funds crossed institutions: BANK_A, BANK_D, MNO_1, MNO_2.
+- 1 agent cash-out(s) totalling KES 19,000.00.
+- All activity fell within 172.2 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

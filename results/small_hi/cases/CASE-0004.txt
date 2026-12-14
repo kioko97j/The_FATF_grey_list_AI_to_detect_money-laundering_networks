@@ -1,0 +1,34 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0004 covers 10 linked transactions between 2026-02-20 03:59 and 2026-02-25 18:13, involving 7 customer accounts. The largest single transaction was KES 68,000.00. The detection model gave a highest risk score of 0.998. The activity is consistent with funds returning to their origin.
+
+2) Parties and accounts
+- BANK_A:AC101241 (bank acct, open 1655 days): sent KES 106,403.00, received KES 144,000.00
+- MNO_2:W104155 (wallet, open 52 days): sent KES 52,000.00, received KES 55,635.00
+- MNO_1:W104909 (wallet, open 43 days): sent KES 48,432.00, received KES 52,000.00
+- MNO_1:W104084 (wallet, open 921 days): sent KES 46,500.00, received KES 48,432.00
+- MNO_1:W103805 (wallet, open 74 days): sent KES 47,300.00, received KES 46,500.00
+- MNO_1:W100707 (wallet, open 1065 days): sent KES 0.00, received KES 30,000.00
+- MNO_1:W101240 (wallet, open 1366 days): sent KES 0.00, received KES 20,768.00
+- Further accounts are listed in the attached evidence pack.
+
+3) Transaction pattern
+- 2026-02-20 03:59: BANK_A:BR100003 to BANK_A:AC101241, KES 68,000.00, cash deposit (TX00227788)
+- 2026-02-20 09:12: BANK_A:BR100002 to BANK_A:AC101241, KES 31,500.00, cash deposit (TX00228344)
+- 2026-02-20 23:30: BANK_A:AC101241 to MNO_2:W104155, KES 55,635.00, bank to wallet (TX00232447)
+- 2026-02-20 23:57: MNO_2:W104155 to MNO_1:W104909, KES 52,000.00, p2p (TX00232480)
+- 2026-02-21 00:11: MNO_1:W104909 to MNO_1:W104084, KES 48,432.00, p2p (TX00232485)
+- 2026-02-21 01:12: MNO_1:W104084 to MNO_1:W103805, KES 46,500.00, p2p (TX00232498)
+- 2026-02-21 01:48: MNO_1:W103805 to BANK_A:AC101241, KES 44,500.00, wallet to bank (TX00232508)
+- 2026-02-25 18:13: BANK_A:AC101241 to MNO_1:W100707, KES 30,000.00, bank to wallet (TX00255705)
+- The remaining transactions are listed in the attached evidence pack.
+
+4) Red flags observed
+- Pattern matched in the typology catalogue: funds returning to their origin.
+- Funds crossed institutions: BANK_A, MNO_1, MNO_2.
+- 1 agent cash-out(s) totalling KES 2,800.00.
+- All activity fell within 134.2 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

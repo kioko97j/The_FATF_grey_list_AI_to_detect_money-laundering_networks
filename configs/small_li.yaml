@@ -1,0 +1,16 @@
+# KenyaAMLSim "small", lower illicit ratio (~0.1% of transactions)
+name: small_li
+seed: 42
+start_date: "2026-01-01"
+days: 60
+customers: 4000
+businesses: 260
+customers_per_agent: 103      # KNBS: 51.4m subscribers / 501,399 agents (2025)
+agent_floor: 60               # keeps several agents per county in small runs
+banks: {BANK_A: 0.40, BANK_B: 0.30, BANK_C: 0.20, BANK_D: 0.10}
+mnos: {MNO_1: 0.85, MNO_2: 0.15}
+illicit_ratio: 0.001
+organisations: 5
+wallet_tx_limit: 250000       # CBK / Safaricom, Sept 2023
+wallet_daily_limit: 500000    # CBK / Safaricom, Aug 2023
+cash_scale: 0.33              # multiplies agent cash-in / cash-out amounts (calibration knob)

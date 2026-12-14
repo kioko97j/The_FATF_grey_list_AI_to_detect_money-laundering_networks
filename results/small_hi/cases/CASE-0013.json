@@ -1,0 +1,120 @@
+{
+ "case_id": "CASE-0013",
+ "risk_score": 0.996,
+ "matched_pattern": "cycle",
+ "pattern_description": "funds returning to their origin",
+ "accounts": [
+  {
+   "id": "MNO_2:W101300",
+   "type": "wallet",
+   "institution": "MNO_2",
+   "age_days": 361,
+   "sent_kes": 118260.0,
+   "received_kes": 101131.0
+  },
+  {
+   "id": "MNO_1:W106020",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 64,
+   "sent_kes": 107000.0,
+   "received_kes": 22500.0
+  },
+  {
+   "id": "MNO_1:W102557",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 64,
+   "sent_kes": 101131.0,
+   "received_kes": 107000.0
+  },
+  {
+   "id": "MNO_2:W104846",
+   "type": "wallet",
+   "institution": "MNO_2",
+   "age_days": 2721,
+   "sent_kes": 0.0,
+   "received_kes": 95000.0
+  },
+  {
+   "id": "MNO_1:AG100049",
+   "type": "agent",
+   "institution": "MNO_1",
+   "age_days": 1862,
+   "sent_kes": 0.0,
+   "received_kes": 760.0
+  }
+ ],
+ "transactions": [
+  {
+   "tx_id": "TX00222685",
+   "time": "2026-02-18 20:47",
+   "from": "MNO_2:W101300",
+   "to": "MNO_1:W106020",
+   "amount_kes": 22500.0,
+   "type": "P2P",
+   "basis": "explanation"
+  },
+  {
+   "tx_id": "TX00251627",
+   "time": "2026-02-24 23:16",
+   "from": "MNO_1:W106020",
+   "to": "MNO_1:W102557",
+   "amount_kes": 107000.0,
+   "type": "P2P",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00251734",
+   "time": "2026-02-25 03:06",
+   "from": "MNO_1:W102557",
+   "to": "MNO_2:W101300",
+   "amount_kes": 101131.0,
+   "type": "P2P",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00251975",
+   "time": "2026-02-25 07:29",
+   "from": "MNO_2:W101300",
+   "to": "MNO_2:W104846",
+   "amount_kes": 95000.0,
+   "type": "P2P",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00252109",
+   "time": "2026-02-25 08:28",
+   "from": "MNO_2:W101300",
+   "to": "MNO_1:AG100049",
+   "amount_kes": 760.0,
+   "type": "CASH_OUT",
+   "basis": "alert"
+  }
+ ],
+ "summary": {
+  "n_transactions": 5,
+  "n_alerts": 4,
+  "n_customer_accounts": 4,
+  "n_wallets": 4,
+  "n_new_wallets_under_30_days": 0,
+  "largest_transaction_kes": 107000.0,
+  "by_type": {
+   "CASH_OUT": {
+    "count": 1,
+    "total_kes": 760.0
+   },
+   "P2P": {
+    "count": 4,
+    "total_kes": 325631.0
+   }
+  },
+  "first": "2026-02-18 20:47",
+  "last": "2026-02-25 08:28",
+  "time_span_hours": 155.7,
+  "institutions": [
+   "MNO_1",
+   "MNO_2"
+  ]
+ }
+}

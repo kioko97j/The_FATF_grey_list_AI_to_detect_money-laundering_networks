@@ -1,0 +1,19 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0057 covers 1 linked transactions between 2026-02-22 20:42 and 2026-02-22 20:42, involving 1 customer accounts. The detection model gave a highest risk score of 0.974.
+
+2) Parties and accounts
+- MNO_1:W102839 (wallet, open 1439 days): sent KES 24,500.00, received KES 0.00
+- Further accounts are listed in the attached evidence pack.
+
+3) Transaction pattern
+- 2026-02-22 20:42: MNO_1:W102839 to MNO_1:AG100022, KES 24,500.00, cash out (TX00241869)
+
+4) Red flags observed
+- No catalogue pattern matched; the alert rests on the model score and needs closer manual review.
+- 1 agent cash-out(s) totalling KES 24,500.00.
+- All activity fell within 0.0 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

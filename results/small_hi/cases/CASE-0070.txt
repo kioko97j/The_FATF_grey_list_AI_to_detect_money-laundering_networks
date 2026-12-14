@@ -1,0 +1,18 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0070 covers 1 linked transactions between 2026-02-25 15:20 and 2026-02-25 15:20, involving 1 customer accounts. The detection model gave a highest risk score of 0.968.
+
+2) Parties and accounts
+- BANK_C:AC105437 (bank acct, open 1404 days): sent KES 0.00, received KES 19,000.00
+- Further accounts are listed in the attached evidence pack.
+
+3) Transaction pattern
+- 2026-02-25 15:20: BANK_C:BR100011 to BANK_C:AC105437, KES 19,000.00, cash deposit (TX00254568)
+
+4) Red flags observed
+- No catalogue pattern matched; the alert rests on the model score and needs closer manual review.
+- All activity fell within 0.0 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

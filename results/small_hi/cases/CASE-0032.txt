@@ -1,0 +1,37 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0032 covers 13 linked transactions between 2026-02-17 13:48 and 2026-02-19 00:20, involving 9 customer accounts. The largest single transaction was KES 12,500.00. The detection model gave a highest risk score of 0.99. The activity is consistent with layering through a paybill or till.
+
+2) Parties and accounts
+- BANK_B:AC104800 (bank acct, open 1841 days): sent KES 5,750.00, received KES 33,000.00
+- MNO_1:PB100253 (paybill, open 838 days): sent KES 0.00, received KES 9,090.00
+- MNO_2:W105962 (wallet, open 1415 days): sent KES 3,740.00, received KES 5,200.00
+- MNO_1:W102426 (wallet, open 38 days): sent KES 2,900.00, received KES 3,350.00
+- MNO_1:W102126 (wallet, open 1011 days): sent KES 3,400.00, received KES 0.00
+- MNO_1:W101698 (wallet, open 1936 days): sent KES 3,350.00, received KES 0.00
+- MNO_1:W100912 (wallet, open 25 days): sent KES 3,250.00, received KES 0.00
+- MNO_1:W106291 (wallet, open 26 days): sent KES 1,600.00, received KES 1,650.00
+- MNO_1:W104649 (wallet, open 1739 days): sent KES 0.00, received KES 2,900.00
+- MNO_1:W103592 (wallet, open 1619 days): sent KES 0.00, received KES 1,800.00
+- Further accounts are listed in the attached evidence pack.
+
+3) Transaction pattern
+- 2026-02-17 13:48: BANK_B:BR100005 to BANK_B:AC104800, KES 8,000.00, cash deposit (TX00215330)
+- 2026-02-17 15:53: BANK_B:BR100005 to BANK_B:AC104800, KES 12,500.00, cash deposit (TX00216304)
+- 2026-02-18 09:28: BANK_B:BR100004 to BANK_B:AC104800, KES 12,500.00, cash deposit (TX00218635)
+- 2026-02-18 15:41: MNO_1:W100912 to MNO_1:PB100253, KES 3,250.00, till (TX00221255)
+- 2026-02-18 15:59: MNO_1:W101698 to MNO_1:W102426, KES 3,350.00, p2p (TX00221386)
+- 2026-02-18 18:27: MNO_1:W102126 to MNO_1:PB100253, KES 3,400.00, till (TX00222254)
+- 2026-02-18 19:46: MNO_1:W102426 to MNO_2:W105962, KES 2,900.00, p2p (TX00222541)
+- 2026-02-18 23:40: MNO_2:W105962 to MNO_1:W104649, KES 2,900.00, p2p (TX00222921)
+- The remaining transactions are listed in the attached evidence pack.
+
+4) Red flags observed
+- Pattern matched in the typology catalogue: layering through a paybill or till.
+- 2 of 8 wallets were opened less than a month before the last transaction.
+- Funds crossed institutions: BANK_B, MNO_1, MNO_2.
+- All activity fell within 34.5 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

@@ -1,0 +1,22 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0017 covers 2 linked transactions between 2026-02-15 21:14 and 2026-02-18 19:45, involving 4 customer accounts. The detection model gave a highest risk score of 0.995.
+
+2) Parties and accounts
+- MNO_1:W101394 (wallet, open 1029 days): sent KES 42,500.00, received KES 0.00
+- BANK_C:AC101395 (bank acct, open 1290 days): sent KES 0.00, received KES 42,500.00
+- MNO_1:W103981 (wallet, open 2072 days): sent KES 1,350.00, received KES 0.00
+- MNO_1:W100941 (wallet, open 667 days): sent KES 0.00, received KES 1,350.00
+
+3) Transaction pattern
+- 2026-02-15 21:14: MNO_1:W103981 to MNO_1:W100941, KES 1,350.00, p2p (TX00208142)
+- 2026-02-18 19:45: MNO_1:W101394 to BANK_C:AC101395, KES 42,500.00, wallet to bank (TX00222540)
+
+4) Red flags observed
+- No catalogue pattern matched; the alert rests on the model score and needs closer manual review.
+- Funds crossed institutions: BANK_C, MNO_1.
+- All activity fell within 70.5 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

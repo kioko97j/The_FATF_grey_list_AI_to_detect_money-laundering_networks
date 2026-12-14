@@ -1,0 +1,28 @@
+DRAFT FOR COMPLIANCE OFFICER REVIEW. NOT FILED.
+
+1) Summary of suspicion
+CASE-0036 covers 5 linked transactions between 2026-02-25 21:00 and 2026-02-25 21:23, involving 6 customer accounts. The largest single transaction was KES 18,000.00. The detection model gave a highest risk score of 0.989. The activity is consistent with fan-out from one bank account to many wallets.
+
+2) Parties and accounts
+- BANK_A:AC101058 (bank acct, open 3055 days): sent KES 44,263.00, received KES 0.00
+- MNO_1:W102570 (wallet, open 1679 days): sent KES 0.00, received KES 18,000.00
+- MNO_2:W102857 (wallet, open 14 days): sent KES 0.00, received KES 11,063.00
+- MNO_1:W106574 (wallet, open 16 days): sent KES 0.00, received KES 6,900.00
+- MNO_1:W102889 (wallet, open 36 days): sent KES 0.00, received KES 4,700.00
+- MNO_1:W100859 (wallet, open 2577 days): sent KES 0.00, received KES 3,600.00
+
+3) Transaction pattern
+- 2026-02-25 21:00: BANK_A:AC101058 to MNO_2:W102857, KES 11,063.00, bank to wallet (TX00256228)
+- 2026-02-25 21:06: BANK_A:AC101058 to MNO_1:W100859, KES 3,600.00, bank to wallet (TX00256247)
+- 2026-02-25 21:07: BANK_A:AC101058 to MNO_1:W102570, KES 18,000.00, bank to wallet (TX00256249)
+- 2026-02-25 21:12: BANK_A:AC101058 to MNO_1:W106574, KES 6,900.00, bank to wallet (TX00256257)
+- 2026-02-25 21:23: BANK_A:AC101058 to MNO_1:W102889, KES 4,700.00, bank to wallet (TX00256274)
+
+4) Red flags observed
+- Pattern matched in the typology catalogue: fan-out from one bank account to many wallets.
+- 2 of 5 wallets were opened less than a month before the last transaction.
+- Funds crossed institutions: BANK_A, MNO_1, MNO_2.
+- All activity fell within 0.4 hours.
+
+5) Recommended action
+A compliance officer should verify the accounts and source of funds, check for a lawful explanation (wages, savings group, fundraising or trade), and decide whether to file with the Financial Reporting Centre. Do not alert the customers concerned.

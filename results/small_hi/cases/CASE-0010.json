@@ -1,0 +1,243 @@
+{
+ "case_id": "CASE-0010",
+ "risk_score": 0.997,
+ "matched_pattern": "fan_out",
+ "pattern_description": "fan-out from one bank account to many wallets",
+ "accounts": [
+  {
+   "id": "BANK_A:BR100000",
+   "type": "branch",
+   "institution": "BANK_A",
+   "age_days": 3056,
+   "sent_kes": 69000.0,
+   "received_kes": 0.0
+  },
+  {
+   "id": "BANK_A:AC105992",
+   "type": "bank_acct",
+   "institution": "BANK_A",
+   "age_days": 1783,
+   "sent_kes": 63618.0,
+   "received_kes": 69000.0
+  },
+  {
+   "id": "MNO_1:W102153",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 63,
+   "sent_kes": 9100.0,
+   "received_kes": 10500.0
+  },
+  {
+   "id": "MNO_1:W103704",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 89,
+   "sent_kes": 0.0,
+   "received_kes": 6250.0
+  },
+  {
+   "id": "MNO_1:W100719",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 239,
+   "sent_kes": 0.0,
+   "received_kes": 4768.0
+  },
+  {
+   "id": "MNO_1:W106156",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 83,
+   "sent_kes": 0.0,
+   "received_kes": 8350.0
+  },
+  {
+   "id": "MNO_1:W101600",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 52,
+   "sent_kes": 0.0,
+   "received_kes": 8350.0
+  },
+  {
+   "id": "MNO_1:W103156",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 71,
+   "sent_kes": 0.0,
+   "received_kes": 5500.0
+  },
+  {
+   "id": "MNO_1:W106136",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 134,
+   "sent_kes": 0.0,
+   "received_kes": 4650.0
+  },
+  {
+   "id": "MNO_1:W103263",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 432,
+   "sent_kes": 0.0,
+   "received_kes": 7900.0
+  },
+  {
+   "id": "MNO_1:W102028",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 2432,
+   "sent_kes": 0.0,
+   "received_kes": 7350.0
+  },
+  {
+   "id": "BANK_A:AC100220",
+   "type": "bank_acct",
+   "institution": "BANK_A",
+   "age_days": 1207,
+   "sent_kes": 0.0,
+   "received_kes": 9100.0
+  }
+ ],
+ "transactions": [
+  {
+   "tx_id": "TX00251722",
+   "time": "2026-02-25 02:27",
+   "from": "BANK_A:BR100000",
+   "to": "BANK_A:AC105992",
+   "amount_kes": 34000.0,
+   "type": "CASH_DEPOSIT",
+   "basis": "explanation"
+  },
+  {
+   "tx_id": "TX00256477",
+   "time": "2026-02-26 01:16",
+   "from": "BANK_A:BR100000",
+   "to": "BANK_A:AC105992",
+   "amount_kes": 35000.0,
+   "type": "CASH_DEPOSIT",
+   "basis": "explanation"
+  },
+  {
+   "tx_id": "TX00259935",
+   "time": "2026-02-26 16:54",
+   "from": "BANK_A:AC105992",
+   "to": "MNO_1:W103704",
+   "amount_kes": 6250.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00259974",
+   "time": "2026-02-26 16:59",
+   "from": "BANK_A:AC105992",
+   "to": "MNO_1:W100719",
+   "amount_kes": 4768.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00260058",
+   "time": "2026-02-26 17:11",
+   "from": "BANK_A:AC105992",
+   "to": "MNO_1:W102153",
+   "amount_kes": 10500.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00260090",
+   "time": "2026-02-26 17:14",
+   "from": "BANK_A:AC105992",
+   "to": "MNO_1:W106156",
+   "amount_kes": 8350.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00260113",
+   "time": "2026-02-26 17:18",
+   "from": "BANK_A:AC105992",
+   "to": "MNO_1:W101600",
+   "amount_kes": 8350.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00260146",
+   "time": "2026-02-26 17:23",
+   "from": "BANK_A:AC105992",
+   "to": "MNO_1:W103156",
+   "amount_kes": 5500.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00260168",
+   "time": "2026-02-26 17:27",
+   "from": "BANK_A:AC105992",
+   "to": "MNO_1:W106136",
+   "amount_kes": 4650.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00260200",
+   "time": "2026-02-26 17:32",
+   "from": "BANK_A:AC105992",
+   "to": "MNO_1:W103263",
+   "amount_kes": 7900.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00260256",
+   "time": "2026-02-26 17:40",
+   "from": "BANK_A:AC105992",
+   "to": "MNO_1:W102028",
+   "amount_kes": 7350.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00260767",
+   "time": "2026-02-26 20:13",
+   "from": "MNO_1:W102153",
+   "to": "BANK_A:AC100220",
+   "amount_kes": 9100.0,
+   "type": "WALLET_TO_BANK",
+   "basis": "alert"
+  }
+ ],
+ "summary": {
+  "n_transactions": 12,
+  "n_alerts": 10,
+  "n_customer_accounts": 11,
+  "n_wallets": 9,
+  "n_new_wallets_under_30_days": 0,
+  "largest_transaction_kes": 35000.0,
+  "by_type": {
+   "BANK_TO_WALLET": {
+    "count": 9,
+    "total_kes": 63618.0
+   },
+   "CASH_DEPOSIT": {
+    "count": 2,
+    "total_kes": 69000.0
+   },
+   "WALLET_TO_BANK": {
+    "count": 1,
+    "total_kes": 9100.0
+   }
+  },
+  "first": "2026-02-25 02:27",
+  "last": "2026-02-26 20:13",
+  "time_span_hours": 41.8,
+  "institutions": [
+   "BANK_A",
+   "MNO_1"
+  ]
+ }
+}

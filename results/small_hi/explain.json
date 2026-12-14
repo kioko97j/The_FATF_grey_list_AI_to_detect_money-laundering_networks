@@ -1,0 +1,40 @@
+{
+  "alerts": 390,
+  "cases": 73,
+  "cases_with_laundering": 23,
+  "multi_alert_cases": 18,
+  "mean_purity_multi": 0.7582124614069059,
+  "mean_coverage_multi": 0.6797973615765955,
+  "typology_match_accuracy_multi": 0.875,
+  "grounded_share": 1.0,
+  "explanations_scored": 21,
+  "explanation": {
+    "explainer": 0.5564,
+    "random": 0.0888,
+    "recent": 0.7005,
+    "fid_plus": 0.2914,
+    "fid_plus_random": 0.0137,
+    "fid_minus": -0.0005
+  },
+  "llm": "",
+  "llm_attempts": 0,
+  "llm_passed": 0,
+  "false_alert_rate_by_group": {
+    "county": {
+      "Kakamega": 0.00185,
+      "Kiambu": 0.00131,
+      "Kisumu": 0.00071,
+      "Machakos": 0.00173,
+      "Mombasa": 0.00242,
+      "Nairobi": 0.00157,
+      "Nakuru": 0.00125,
+      "Uasin Gishu": 0.00271
+    },
+    "age_band": {
+      "18-25": 0.00258,
+      "26-35": 0.00118,
+      "36-50": 0.00115,
+      "51+": 0.00336
+    }
+  }
+}

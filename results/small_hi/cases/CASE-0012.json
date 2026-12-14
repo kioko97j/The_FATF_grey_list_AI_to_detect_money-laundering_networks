@@ -1,0 +1,308 @@
+{
+ "case_id": "CASE-0012",
+ "risk_score": 0.997,
+ "matched_pattern": "fan_out",
+ "pattern_description": "fan-out from one bank account to many wallets",
+ "accounts": [
+  {
+   "id": "BANK_B:BR100005",
+   "type": "branch",
+   "institution": "BANK_B",
+   "age_days": 3056,
+   "sent_kes": 12500.0,
+   "received_kes": 0.0
+  },
+  {
+   "id": "BANK_B:BR100004",
+   "type": "branch",
+   "institution": "BANK_B",
+   "age_days": 3056,
+   "sent_kes": 12500.0,
+   "received_kes": 0.0
+  },
+  {
+   "id": "BANK_B:AC104800",
+   "type": "bank_acct",
+   "institution": "BANK_B",
+   "age_days": 1848,
+   "sent_kes": 22661.0,
+   "received_kes": 25000.0
+  },
+  {
+   "id": "BANK_A:BR100000",
+   "type": "branch",
+   "institution": "BANK_A",
+   "age_days": 3056,
+   "sent_kes": 52000.0,
+   "received_kes": 0.0
+  },
+  {
+   "id": "BANK_A:AC103635",
+   "type": "bank_acct",
+   "institution": "BANK_A",
+   "age_days": 861,
+   "sent_kes": 43233.0,
+   "received_kes": 52000.0
+  },
+  {
+   "id": "MNO_1:W103483",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 2196,
+   "sent_kes": 41000.0,
+   "received_kes": 43233.0
+  },
+  {
+   "id": "MNO_1:W102186",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 2839,
+   "sent_kes": 38000.0,
+   "received_kes": 41000.0
+  },
+  {
+   "id": "MNO_1:W100621",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 51,
+   "sent_kes": 36000.0,
+   "received_kes": 40200.0
+  },
+  {
+   "id": "MNO_1:W105980",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 42,
+   "sent_kes": 0.0,
+   "received_kes": 3050.0
+  },
+  {
+   "id": "MNO_1:W103986",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 47,
+   "sent_kes": 0.0,
+   "received_kes": 3200.0
+  },
+  {
+   "id": "MNO_1:W106131",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 94,
+   "sent_kes": 0.0,
+   "received_kes": 3661.0
+  },
+  {
+   "id": "MNO_1:W106235",
+   "type": "wallet",
+   "institution": "MNO_1",
+   "age_days": 570,
+   "sent_kes": 0.0,
+   "received_kes": 2500.0
+  },
+  {
+   "id": "MNO_2:W101800",
+   "type": "wallet",
+   "institution": "MNO_2",
+   "age_days": 49,
+   "sent_kes": 0.0,
+   "received_kes": 2050.0
+  },
+  {
+   "id": "MNO_2:W103353",
+   "type": "wallet",
+   "institution": "MNO_2",
+   "age_days": 2321,
+   "sent_kes": 0.0,
+   "received_kes": 6000.0
+  },
+  {
+   "id": "MNO_2:AG100043",
+   "type": "agent",
+   "institution": "MNO_2",
+   "age_days": 324,
+   "sent_kes": 0.0,
+   "received_kes": 15000.0
+  },
+  {
+   "id": "MNO_1:AG100070",
+   "type": "agent",
+   "institution": "MNO_1",
+   "age_days": 984,
+   "sent_kes": 0.0,
+   "received_kes": 21000.0
+  }
+ ],
+ "transactions": [
+  {
+   "tx_id": "TX00216304",
+   "time": "2026-02-17 15:53",
+   "from": "BANK_B:BR100005",
+   "to": "BANK_B:AC104800",
+   "amount_kes": 12500.0,
+   "type": "CASH_DEPOSIT",
+   "basis": "explanation"
+  },
+  {
+   "tx_id": "TX00218635",
+   "time": "2026-02-18 09:28",
+   "from": "BANK_B:BR100004",
+   "to": "BANK_B:AC104800",
+   "amount_kes": 12500.0,
+   "type": "CASH_DEPOSIT",
+   "basis": "explanation"
+  },
+  {
+   "tx_id": "TX00253201",
+   "time": "2026-02-25 12:16",
+   "from": "BANK_B:AC104800",
+   "to": "MNO_1:W105980",
+   "amount_kes": 3050.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00253272",
+   "time": "2026-02-25 12:26",
+   "from": "BANK_B:AC104800",
+   "to": "MNO_1:W103986",
+   "amount_kes": 3200.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00253306",
+   "time": "2026-02-25 12:30",
+   "from": "BANK_B:AC104800",
+   "to": "MNO_1:W106131",
+   "amount_kes": 3661.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00253338",
+   "time": "2026-02-25 12:34",
+   "from": "BANK_B:AC104800",
+   "to": "MNO_1:W106235",
+   "amount_kes": 2500.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00253450",
+   "time": "2026-02-25 12:48",
+   "from": "BANK_B:AC104800",
+   "to": "MNO_2:W101800",
+   "amount_kes": 2050.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00253538",
+   "time": "2026-02-25 13:01",
+   "from": "BANK_B:AC104800",
+   "to": "MNO_2:W103353",
+   "amount_kes": 6000.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00253703",
+   "time": "2026-02-25 13:22",
+   "from": "BANK_B:AC104800",
+   "to": "MNO_1:W100621",
+   "amount_kes": 2200.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00256370",
+   "time": "2026-02-25 22:35",
+   "from": "BANK_A:BR100000",
+   "to": "BANK_A:AC103635",
+   "amount_kes": 52000.0,
+   "type": "CASH_DEPOSIT",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00259768",
+   "time": "2026-02-26 16:27",
+   "from": "BANK_A:AC103635",
+   "to": "MNO_1:W103483",
+   "amount_kes": 43233.0,
+   "type": "BANK_TO_WALLET",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00259840",
+   "time": "2026-02-26 16:39",
+   "from": "MNO_1:W103483",
+   "to": "MNO_1:W102186",
+   "amount_kes": 41000.0,
+   "type": "P2P",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00259966",
+   "time": "2026-02-26 16:57",
+   "from": "MNO_1:W102186",
+   "to": "MNO_1:W100621",
+   "amount_kes": 38000.0,
+   "type": "P2P",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00260458",
+   "time": "2026-02-26 18:29",
+   "from": "MNO_1:W100621",
+   "to": "MNO_2:AG100043",
+   "amount_kes": 15000.0,
+   "type": "CASH_OUT",
+   "basis": "alert"
+  },
+  {
+   "tx_id": "TX00260592",
+   "time": "2026-02-26 19:07",
+   "from": "MNO_1:W100621",
+   "to": "MNO_1:AG100070",
+   "amount_kes": 21000.0,
+   "type": "CASH_OUT",
+   "basis": "alert"
+  }
+ ],
+ "summary": {
+  "n_transactions": 15,
+  "n_alerts": 13,
+  "n_customer_accounts": 11,
+  "n_wallets": 9,
+  "n_new_wallets_under_30_days": 0,
+  "largest_transaction_kes": 52000.0,
+  "by_type": {
+   "BANK_TO_WALLET": {
+    "count": 8,
+    "total_kes": 65894.0
+   },
+   "CASH_DEPOSIT": {
+    "count": 3,
+    "total_kes": 77000.0
+   },
+   "CASH_OUT": {
+    "count": 2,
+    "total_kes": 36000.0
+   },
+   "P2P": {
+    "count": 2,
+    "total_kes": 79000.0
+   }
+  },
+  "first": "2026-02-17 15:53",
+  "last": "2026-02-26 19:07",
+  "time_span_hours": 219.2,
+  "institutions": [
+   "BANK_A",
+   "BANK_B",
+   "MNO_1",
+   "MNO_2"
+  ]
+ }
+}
